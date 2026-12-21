@@ -1,0 +1,11 @@
+"species","host_type","Detected in both","Organic only","Mineral only","Not detected"
+"ACRU","AM",0,0.0769230769230769,0.0769230769230769,0.846153846153846
+"ACSA","AM",0.7,0.3,0,0
+"BELE","ECM",0.222222222222222,0.0555555555555556,0,0.722222222222222
+"BEPA","ECM",0,0,0,1
+"CAOV","ECM",0,1,0,0
+"FRAM","AM",1,0,0,0
+"PRSE","AM",0,0,0,1
+"QURU","ECM",0,0,0,1
+"QUVE","ECM",0,0,0,1
+"SAAL","AM",1,0,0,0

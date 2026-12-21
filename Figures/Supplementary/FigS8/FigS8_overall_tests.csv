@@ -1,0 +1,7 @@
+"model","strategy_p","layer_p","interaction_p","metric","label"
+"Negative-binomial GLMM",0.1245199429114,6.90119945762212e-06,0.058862670655465,"Observed fungal ASV richness","Host P=0.125
+Soil P<0.001
+Host × Soil P=0.059"
+"Gaussian LMM",0.083848324608173,0.064657720035364,0.065509196153995,"Shannon diversity","Host P=0.084
+Soil P=0.065
+Host × Soil P=0.066"

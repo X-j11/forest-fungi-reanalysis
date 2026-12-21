@@ -1,0 +1,16 @@
+"guild","term","R2","F","p_value","inference_units","permutations"
+"All fungi","Host strategy",0.0501902252080733,7.60930517012825,0.174603174603175,"10 species",252
+"All fungi","Soil horizon",0.0334181969799727,4.76426331225286,1e-04,"67 complete guild-detected tree pairs",9999
+"All fungi","Species-level shift",0.0343337013427601,2.31103704290248,0.126984126984127,"10 species; 67 pairs",252
+"AMF","Host strategy",0.0293736763466812,1.36181700762607,0.333333333333333,"6 species",15
+"AMF","Soil horizon",0.0327166339955915,1.15783292329323,0.1668,"18 complete guild-detected tree pairs",9999
+"AMF","Species-level shift",0.0487431806494908,0.819853140106096,1,"4 species; 18 pairs",4
+"EMF","Host strategy",0.022477110021588,3.12717686130447,0.0476190476190476,"10 species",252
+"EMF","Soil horizon",0.0161880731289079,1.99843672657797,1e-04,"61 complete guild-detected tree pairs",9999
+"EMF","Species-level shift",0.0203811610156519,1.22750650770475,0.0873015873015873,"10 species; 61 pairs",252
+"Plant pathogens","Host strategy",0.028379344050623,3.88469793804952,0.301587301587302,"10 species",252
+"Plant pathogens","Soil horizon",0.0233854085720799,2.8836756132011,1e-04,"60 complete guild-detected tree pairs",9999
+"Plant pathogens","Species-level shift",0.0180588815240161,1.0666781425943,0.880952380952381,"10 species; 60 pairs",252
+"Saprotrophs","Host strategy",0.0649322235071797,9.99953203403504,0.142857142857143,"10 species",252
+"Saprotrophs","Soil horizon",0.0557232582354066,8.32837996772424,1e-04,"67 complete guild-detected tree pairs",9999
+"Saprotrophs","Species-level shift",0.0474519132180213,3.23802483252201,0.0634920634920635,"10 species; 67 pairs",252

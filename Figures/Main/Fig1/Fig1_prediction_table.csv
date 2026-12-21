@@ -1,0 +1,17 @@
+"myc_type","layer","species","tree_id","guild","component","estimate","low","high"
+"AM","Mineral","ACRU","BB1","AMF","Positive-only abundance",0.00122468321712482,0.000873428325631978,0.00171695480353648
+"ECM","Mineral","ACRU","BB1","AMF","Positive-only abundance",0.000788397147135418,0.000360673015760988,0.00172248766945925
+"AM","Organic","ACRU","BB1","AMF","Positive-only abundance",0.00135042647950514,0.000940329713463152,0.00193902759754729
+"ECM","Organic","ACRU","BB1","AMF","Positive-only abundance",0.000675527476092,0.000342488466291018,0.00133198524365084
+"AM","Mineral","ACRU","BB1","EMF","Zero-inflated abundance distribution",0.107136244679024,0.0452159054765274,0.233146458343799
+"ECM","Mineral","ACRU","BB1","EMF","Zero-inflated abundance distribution",0.437210202406422,0.236649827870724,0.660640797292226
+"AM","Organic","ACRU","BB1","EMF","Zero-inflated abundance distribution",0.147847087589673,0.064790806598137,0.302891089431762
+"ECM","Organic","ACRU","BB1","EMF","Zero-inflated abundance distribution",0.503626331013199,0.288467278684651,0.717450642403731
+"AM","Mineral","ACRU","BB1","Saprotrophs","Beta abundance distribution",0.360075198831739,0.28070434626993,0.44791339096029
+"ECM","Mineral","ACRU","BB1","Saprotrophs","Beta abundance distribution",0.226379107326845,0.166655884758407,0.299805076986455
+"AM","Organic","ACRU","BB1","Saprotrophs","Beta abundance distribution",0.334471880223759,0.258108219589427,0.420619275011367
+"ECM","Organic","ACRU","BB1","Saprotrophs","Beta abundance distribution",0.174848825665829,0.125942891681073,0.237583731329059
+"AM","Mineral","ACRU","BB1","Plant_pathogens","Zero-inflated abundance distribution",0.00276692281938753,0.0014097906816988,0.00542340010178969
+"ECM","Mineral","ACRU","BB1","Plant_pathogens","Zero-inflated abundance distribution",0.00151949312690275,0.000739359367064967,0.00312021335152516
+"AM","Organic","ACRU","BB1","Plant_pathogens","Zero-inflated abundance distribution",0.00601230826996493,0.00312796069163572,0.0115256125418961
+"ECM","Organic","ACRU","BB1","Plant_pathogens","Zero-inflated abundance distribution",0.00277672052360151,0.00137290359994358,0.00560790296395188

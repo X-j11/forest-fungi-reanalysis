@@ -1,0 +1,5 @@
+"guild","component","p_host","p_soil","p_host_soil"
+"AMF","Positive-only abundance",0.0562621935754679,0.770192452910695,0.917015639151603
+"EMF","Zero-inflated abundance distribution",0.000423968054550408,0.00199973654657846,0.964988591392132
+"Plant_pathogens","Zero-inflated abundance distribution",0.0925571481578847,8.281822820335e-09,0.149443884250207
+"Saprotrophs","Ordinary beta abundance distribution",0.0133845147911177,0.000200014614138702,0.134403837347779

@@ -1,0 +1,61 @@
+"guild","response","variable","variable_label","n","standardized_effect","p_value","diagnostic_pass","p_adj"
+"AMF","AMF detection (exploratory)","mean_vwc","Water content",141,1.68302404843448,,TRUE,
+"AMF","AMF detection (exploratory)","mean_orp","Redox potential",141,-1.77659326801989,,TRUE,
+"AMF","AMF detection (exploratory)","mean_st","Soil temperature",141,1.074911694785,,TRUE,
+"AMF","AMF detection (exploratory)","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","mcrA abundance",141,1.06797116855449,,TRUE,
+"AMF","AMF detection (exploratory)","mmox_loose","mmoX abundance",142,2.35447008236566,,TRUE,
+"AMF","AMF detection (exploratory)","pmoa_loose","pmoA abundance",143,3.21738869499455,,TRUE,
+"AMF","AMF detection (exploratory)","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","16S abundance",143,2.60233777065359,,TRUE,
+"AMF","AMF detection (exploratory)","ITS_per_ul","ITS abundance",143,-0.854505079582701,,TRUE,
+"AMF","AMF detection (exploratory)","CH4_int_.Internal.gas.concentration.of.methane.","Internal CH4",143,-0.551112483988712,,TRUE,
+"AMF","AMF detection (exploratory)","CO2_int","Internal CO2",143,0.326013758044055,,TRUE,
+"AMF","AMF detection (exploratory)","N2O_int","Internal N2O",143,0.0988934271168816,,TRUE,
+"AMF","AMF detection (exploratory)","O2_int","Internal O2",143,1.00792184405035,,TRUE,
+"AMF","AMF positive abundance (exploratory)","mean_vwc","Water content",45,0.0726114424013111,,TRUE,
+"AMF","AMF positive abundance (exploratory)","mean_orp","Redox potential",45,,,FALSE,
+"AMF","AMF positive abundance (exploratory)","mean_st","Soil temperature",45,,,FALSE,
+"AMF","AMF positive abundance (exploratory)","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","mcrA abundance",47,0.178301409058162,,TRUE,
+"AMF","AMF positive abundance (exploratory)","mmox_loose","mmoX abundance",47,0.0325871866471745,,TRUE,
+"AMF","AMF positive abundance (exploratory)","pmoa_loose","pmoA abundance",47,,,FALSE,
+"AMF","AMF positive abundance (exploratory)","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","16S abundance",47,0.0678344907711406,,TRUE,
+"AMF","AMF positive abundance (exploratory)","ITS_per_ul","ITS abundance",47,-0.283367710757639,,TRUE,
+"AMF","AMF positive abundance (exploratory)","CH4_int_.Internal.gas.concentration.of.methane.","Internal CH4",47,-0.240853987145178,,TRUE,
+"AMF","AMF positive abundance (exploratory)","CO2_int","Internal CO2",47,,,FALSE,
+"AMF","AMF positive abundance (exploratory)","N2O_int","Internal N2O",47,0.180483558155443,,TRUE,
+"AMF","AMF positive abundance (exploratory)","O2_int","Internal O2",47,-0.0903634550955328,,TRUE,
+"EMF","EMF relative ITS abundance","mean_vwc","Water content",141,-0.203887660805709,3.10479105454192e-05,TRUE,0.000186287463272515
+"EMF","EMF relative ITS abundance","mean_orp","Redox potential",141,0.123311926611697,0.000277258735938007,TRUE,0.00110903494375203
+"EMF","EMF relative ITS abundance","mean_st","Soil temperature",141,-0.0868299647877195,0.00146974146383726,TRUE,0.00440922439151178
+"EMF","EMF relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","mcrA abundance",141,-0.090241936398887,0.345136638568567,TRUE,0.347148398623565
+"EMF","EMF relative ITS abundance","mmox_loose","mmoX abundance",142,-0.37682039043921,2.62816954319406e-05,TRUE,0.000186287463272515
+"EMF","EMF relative ITS abundance","pmoa_loose","pmoA abundance",143,-0.137044313049212,0.0484136020908001,TRUE,0.0968272041816003
+"EMF","EMF relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","16S abundance",143,-0.121943506105623,0.0415634337674665,TRUE,0.0968272041816003
+"EMF","EMF relative ITS abundance","ITS_per_ul","ITS abundance",143,0.119962579971586,0.0739750466588695,TRUE,0.126814365700919
+"EMF","EMF relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.","Internal CH4",143,-0.0240330292647922,0.31178516511193,TRUE,0.347148398623565
+"EMF","EMF relative ITS abundance","CO2_int","Internal CO2",143,-0.10679916370198,0.28269341334729,TRUE,0.347148398623565
+"EMF","EMF relative ITS abundance","N2O_int","Internal N2O",143,-0.109856233586162,0.229763024017248,TRUE,0.344644536025871
+"EMF","EMF relative ITS abundance","O2_int","Internal O2",143,0.0270841938669356,0.347148398623565,TRUE,0.347148398623565
+"Plant_pathogens","Plant pathogens relative ITS abundance","mean_vwc","Water content",141,0.538840237161196,1.26701503816238e-05,TRUE,7.6020902289743e-05
+"Plant_pathogens","Plant pathogens relative ITS abundance","mean_orp","Redox potential",141,-0.293381484276487,0.0316280066788839,TRUE,0.0632560133577678
+"Plant_pathogens","Plant pathogens relative ITS abundance","mean_st","Soil temperature",141,0.0314499850321358,0.952415410435443,TRUE,0.952415410435443
+"Plant_pathogens","Plant pathogens relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","mcrA abundance",141,0.0652147242589315,0.215665160988298,TRUE,0.287553547984398
+"Plant_pathogens","Plant pathogens relative ITS abundance","mmox_loose","mmoX abundance",142,0.331394983324561,0.0229338352808074,TRUE,0.0550412046739379
+"Plant_pathogens","Plant pathogens relative ITS abundance","pmoa_loose","pmoA abundance",143,0.301552419512614,0.000223021733156959,TRUE,0.000892086932627837
+"Plant_pathogens","Plant pathogens relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","16S abundance",143,0.430148334728703,2.288583870743e-07,TRUE,2.7463006448916e-06
+"Plant_pathogens","Plant pathogens relative ITS abundance","ITS_per_ul","ITS abundance",143,-0.0439649612995191,0.757660898783834,TRUE,0.909193078540601
+"Plant_pathogens","Plant pathogens relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.","Internal CH4",143,-0.0365426316345628,0.859326452929119,TRUE,0.937447039559039
+"Plant_pathogens","Plant pathogens relative ITS abundance","CO2_int","Internal CO2",143,0.0301187065698223,0.0690642493214302,TRUE,0.115088274819537
+"Plant_pathogens","Plant pathogens relative ITS abundance","N2O_int","Internal N2O",143,0.0645337203955351,0.00869305211191821,TRUE,0.0260791563357546
+"Plant_pathogens","Plant pathogens relative ITS abundance","O2_int","Internal O2",143,0.00968835559617709,0.0767255165463583,TRUE,0.115088274819537
+"Saprotrophs","Saprotrophs relative ITS abundance","mean_vwc","Water content",141,0.0485458889172128,0.415545274436259,TRUE,0.563127564551542
+"Saprotrophs","Saprotrophs relative ITS abundance","mean_orp","Redox potential",141,-0.0109048956775687,0.8050659128118,TRUE,0.8050659128118
+"Saprotrophs","Saprotrophs relative ITS abundance","mean_st","Soil temperature",141,0.138646867118917,0.000811479637879412,TRUE,0.00973775565455295
+"Saprotrophs","Saprotrophs relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","mcrA abundance",141,0.044962537688881,0.198593278277955,TRUE,0.348225087964044
+"Saprotrophs","Saprotrophs relative ITS abundance","mmox_loose","mmoX abundance",142,0.158622453898443,0.00202661168901181,TRUE,0.0121596701340709
+"Saprotrophs","Saprotrophs relative ITS abundance","pmoa_loose","pmoA abundance",143,0.0913712716610501,0.0401497651907881,TRUE,0.144562258792617
+"Saprotrophs","Saprotrophs relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","16S abundance",143,0.041021029507014,0.422345673413657,TRUE,0.563127564551542
+"Saprotrophs","Saprotrophs relative ITS abundance","ITS_per_ul","ITS abundance",143,-0.0168234133365678,0.656888010518958,TRUE,0.788265612622749
+"Saprotrophs","Saprotrophs relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.","Internal CH4",143,0.0550799413741025,0.203131301312359,TRUE,0.348225087964044
+"Saprotrophs","Saprotrophs relative ITS abundance","CO2_int","Internal CO2",143,0.0743358435364132,0.0481874195975391,TRUE,0.144562258792617
+"Saprotrophs","Saprotrophs relative ITS abundance","N2O_int","Internal N2O",143,0.056710037456636,0.123692970396472,TRUE,0.296863128951532
+"Saprotrophs","Saprotrophs relative ITS abundance","O2_int","Internal O2",143,-0.0139789205167394,0.72690452754258,TRUE,0.792986757319178

@@ -1,0 +1,4 @@
+"guild","term","R2","F","p_value","inference_units","permutations"
+"All fungi","Host strategy",0.0501902252080733,7.60930517012825,0.174603174603175,"10 species",252
+"All fungi","Soil horizon",0.0334181969799727,4.76426331225286,1e-04,"67 complete tree pairs",9999
+"All fungi","Species-level shift test",0.03433370134276,2.31103704290247,0.126984126984127,"10 species; 67 pairs",252

@@ -1,0 +1,6 @@
+"guild","metric","model","p_host","p_soil","p_interaction"
+"AMF","Detection prevalence","Binomial GLMM nested-model LRT",0.0336863961619284,0.105284826635515,0.700965728454782
+"AMF","Positive-only Shannon diversity","LMM nested-model LRT",0.0871872371071591,0.962160460001104,0.10710410562343
+"EMF","Shannon diversity","LMM nested-model LRT",0.0517736159415676,0.61660327734123,0.666950278292398
+"Saprotrophs","Shannon diversity","LMM nested-model LRT",0.207873738142754,0.00140298729813036,0.7324650765847
+"Plant_pathogens","Shannon diversity","LMM nested-model LRT",0.155131707087133,0.00315303125522347,0.320339154523409

@@ -1,0 +1,153 @@
+"guild","response","variables","stage","n","convergence","pdHess"
+"AMF","AMF detection (exploratory)","mean_vwc","base",141,0,TRUE
+"AMF","AMF detection (exploratory)","mean_vwc","full",141,0,TRUE
+"AMF","AMF detection (exploratory)","mean_orp","base",141,0,TRUE
+"AMF","AMF detection (exploratory)","mean_orp","full",141,0,TRUE
+"AMF","AMF detection (exploratory)","mean_st","base",141,0,TRUE
+"AMF","AMF detection (exploratory)","mean_st","full",141,0,TRUE
+"AMF","AMF detection (exploratory)","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","base",141,0,TRUE
+"AMF","AMF detection (exploratory)","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","full",141,0,TRUE
+"AMF","AMF detection (exploratory)","mmox_loose","base",142,0,TRUE
+"AMF","AMF detection (exploratory)","mmox_loose","full",142,0,TRUE
+"AMF","AMF detection (exploratory)","pmoa_loose","base",143,0,TRUE
+"AMF","AMF detection (exploratory)","pmoa_loose","full",143,0,TRUE
+"AMF","AMF detection (exploratory)","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","base",143,0,TRUE
+"AMF","AMF detection (exploratory)","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","full",143,0,TRUE
+"AMF","AMF detection (exploratory)","ITS_per_ul","base",143,0,TRUE
+"AMF","AMF detection (exploratory)","ITS_per_ul","full",143,0,TRUE
+"AMF","AMF detection (exploratory)","CH4_int_.Internal.gas.concentration.of.methane.","base",143,0,TRUE
+"AMF","AMF detection (exploratory)","CH4_int_.Internal.gas.concentration.of.methane.","full",143,0,TRUE
+"AMF","AMF detection (exploratory)","CO2_int","base",143,0,TRUE
+"AMF","AMF detection (exploratory)","CO2_int","full",143,0,TRUE
+"AMF","AMF detection (exploratory)","N2O_int","base",143,0,TRUE
+"AMF","AMF detection (exploratory)","N2O_int","full",143,0,TRUE
+"AMF","AMF detection (exploratory)","O2_int","base",143,0,TRUE
+"AMF","AMF detection (exploratory)","O2_int","full",143,0,TRUE
+"AMF","AMF positive abundance (exploratory)","mean_vwc","base",45,0,TRUE
+"AMF","AMF positive abundance (exploratory)","mean_vwc","full",45,0,TRUE
+"AMF","AMF positive abundance (exploratory)","mean_orp","base",45,0,TRUE
+"AMF","AMF positive abundance (exploratory)","mean_orp","full",45,0,FALSE
+"AMF","AMF positive abundance (exploratory)","mean_st","base",45,0,TRUE
+"AMF","AMF positive abundance (exploratory)","mean_st","full",45,0,FALSE
+"AMF","AMF positive abundance (exploratory)","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","base",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","full",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","mmox_loose","base",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","mmox_loose","full",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","pmoa_loose","base",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","pmoa_loose","full",47,0,FALSE
+"AMF","AMF positive abundance (exploratory)","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","base",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","full",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","ITS_per_ul","base",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","ITS_per_ul","full",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","CH4_int_.Internal.gas.concentration.of.methane.","base",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","CH4_int_.Internal.gas.concentration.of.methane.","full",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","CO2_int","base",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","CO2_int","full",47,0,FALSE
+"AMF","AMF positive abundance (exploratory)","N2O_int","base",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","N2O_int","full",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","O2_int","base",47,0,TRUE
+"AMF","AMF positive abundance (exploratory)","O2_int","full",47,0,TRUE
+"EMF","EMF relative ITS abundance","mean_vwc","base",141,0,TRUE
+"EMF","EMF relative ITS abundance","mean_vwc","full",141,0,TRUE
+"EMF","EMF relative ITS abundance","mean_orp","base",141,0,TRUE
+"EMF","EMF relative ITS abundance","mean_orp","full",141,0,TRUE
+"EMF","EMF relative ITS abundance","mean_st","base",141,0,TRUE
+"EMF","EMF relative ITS abundance","mean_st","full",141,0,TRUE
+"EMF","EMF relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","base",141,0,TRUE
+"EMF","EMF relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","full",141,0,TRUE
+"EMF","EMF relative ITS abundance","mmox_loose","base",142,0,TRUE
+"EMF","EMF relative ITS abundance","mmox_loose","full",142,0,TRUE
+"EMF","EMF relative ITS abundance","pmoa_loose","base",143,0,TRUE
+"EMF","EMF relative ITS abundance","pmoa_loose","full",143,0,TRUE
+"EMF","EMF relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","base",143,0,TRUE
+"EMF","EMF relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","full",143,0,TRUE
+"EMF","EMF relative ITS abundance","ITS_per_ul","base",143,0,TRUE
+"EMF","EMF relative ITS abundance","ITS_per_ul","full",143,0,TRUE
+"EMF","EMF relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.","base",143,0,TRUE
+"EMF","EMF relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.","full",143,0,TRUE
+"EMF","EMF relative ITS abundance","CO2_int","base",143,0,TRUE
+"EMF","EMF relative ITS abundance","CO2_int","full",143,0,TRUE
+"EMF","EMF relative ITS abundance","N2O_int","base",143,0,TRUE
+"EMF","EMF relative ITS abundance","N2O_int","full",143,0,TRUE
+"EMF","EMF relative ITS abundance","O2_int","base",143,0,TRUE
+"EMF","EMF relative ITS abundance","O2_int","full",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mean_vwc","base",141,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mean_vwc","full",141,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mean_orp","base",141,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mean_orp","full",141,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mean_st","base",141,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mean_st","full",141,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","base",141,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","full",141,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mmox_loose","base",142,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mmox_loose","full",142,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","pmoa_loose","base",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","pmoa_loose","full",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","base",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","full",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","ITS_per_ul","base",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","ITS_per_ul","full",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.","base",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.","full",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","CO2_int","base",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","CO2_int","full",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","N2O_int","base",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","N2O_int","full",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","O2_int","base",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","O2_int","full",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mean_vwc","base",141,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mean_vwc","full",141,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mean_orp","base",141,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mean_orp","full",141,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mean_st","base",141,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mean_st","full",141,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","base",141,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.","full",141,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mmox_loose","base",142,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mmox_loose","full",142,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","pmoa_loose","base",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","pmoa_loose","full",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","base",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.","full",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","ITS_per_ul","base",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","ITS_per_ul","full",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.","base",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.","full",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","CO2_int","base",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","CO2_int","full",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","N2O_int","base",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","N2O_int","full",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","O2_int","base",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","O2_int","full",143,0,TRUE
+"AMF","AMF detection (exploratory)","mean_vwc;mean_orp;mean_st","base",141,0,TRUE
+"AMF","AMF detection (exploratory)","mean_vwc;mean_orp;mean_st","full",141,0,TRUE
+"AMF","AMF detection (exploratory)","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.;mmox_loose;pmoa_loose","base",140,0,TRUE
+"AMF","AMF detection (exploratory)","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.;mmox_loose;pmoa_loose","full",140,0,TRUE
+"AMF","AMF detection (exploratory)","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.;ITS_per_ul","base",143,0,TRUE
+"AMF","AMF detection (exploratory)","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.;ITS_per_ul","full",143,0,FALSE
+"AMF","AMF detection (exploratory)","CH4_int_.Internal.gas.concentration.of.methane.;CO2_int;N2O_int;O2_int","base",143,0,TRUE
+"AMF","AMF detection (exploratory)","CH4_int_.Internal.gas.concentration.of.methane.;CO2_int;N2O_int;O2_int","full",143,0,TRUE
+"EMF","EMF relative ITS abundance","mean_vwc;mean_orp;mean_st","base",141,0,TRUE
+"EMF","EMF relative ITS abundance","mean_vwc;mean_orp;mean_st","full",141,0,TRUE
+"EMF","EMF relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.;mmox_loose;pmoa_loose","base",140,0,TRUE
+"EMF","EMF relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.;mmox_loose;pmoa_loose","full",140,0,TRUE
+"EMF","EMF relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.;ITS_per_ul","base",143,0,TRUE
+"EMF","EMF relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.;ITS_per_ul","full",143,0,TRUE
+"EMF","EMF relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.;CO2_int;N2O_int;O2_int","base",143,0,TRUE
+"EMF","EMF relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.;CO2_int;N2O_int;O2_int","full",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mean_vwc;mean_orp;mean_st","base",141,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mean_vwc;mean_orp;mean_st","full",141,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.;mmox_loose;pmoa_loose","base",140,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.;mmox_loose;pmoa_loose","full",140,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.;ITS_per_ul","base",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.;ITS_per_ul","full",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.;CO2_int;N2O_int;O2_int","base",143,0,TRUE
+"Plant_pathogens","Plant pathogens relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.;CO2_int;N2O_int;O2_int","full",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mean_vwc;mean_orp;mean_st","base",141,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mean_vwc;mean_orp;mean_st","full",141,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.;mmox_loose;pmoa_loose","base",140,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","mcra_probe_loose_.Methanogen.abundance.as.determined.via.ddPCR.;mmox_loose;pmoa_loose","full",140,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.;ITS_per_ul","base",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","X16S_per_ul_.16S.abundance.as.determined.via.qPCR.;ITS_per_ul","full",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.;CO2_int;N2O_int;O2_int","base",143,0,TRUE
+"Saprotrophs","Saprotrophs relative ITS abundance","CH4_int_.Internal.gas.concentration.of.methane.;CO2_int;N2O_int;O2_int","full",143,0,TRUE

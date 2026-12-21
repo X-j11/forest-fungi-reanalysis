@@ -1,0 +1,5 @@
+"guild","response","p_species","p_layer"
+"AMF","tree-level detection",1e-04,0.125
+"EMF","logit relative abundance",9.60112105408137e-22,0.29179114783438
+"Plant_pathogens","logit relative abundance",1.15296453004468e-08,4.55988781488255e-05
+"Saprotrophs","ordinary beta mixed model (logit link)",4.6476389826731e-23,0.00101235758302069

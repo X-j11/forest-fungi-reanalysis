@@ -1,0 +1,16 @@
+"host_type","transition","n","total","prop","label"
+"AM","Detected in both",14,33,0.424242424242424,"14
+42%"
+"AM","Organic only",4,33,0.121212121212121,"4
+12%"
+"AM","Mineral only",1,33,0.0303030303030303,"1
+3%"
+"AM","Not detected",14,33,0.424242424242424,"14
+42%"
+"ECM","Detected in both",4,34,0.117647058823529,"4
+12%"
+"ECM","Organic only",2,34,0.0588235294117647,"2
+6%"
+"ECM","Mineral only",0,34,0,""
+"ECM","Not detected",28,34,0.823529411764706,"28
+82%"
